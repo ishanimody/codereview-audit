@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+venv/
+backend/venv/
+
+# Env files
+.env
+.env.*
+backend/.env
+backend/app/.env
+
+# Local DB
+*.db
+backend/codeaudit.db
