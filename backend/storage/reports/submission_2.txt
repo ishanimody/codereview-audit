@@ -1,0 +1,20 @@
+
+    CodeAudit Report — Submission 2
+    =====================================
+
+    Score: 77
+
+    Summary:
+    [QUALITY]
+Lines: 7, Comments: 0, Long lines: 0, Complexity: 1.
+
+[SECURITY]
+Security issues: 0
+
+[PERFORMANCE]
+Loop count: 0, Nested risk: False
+
+    Issues:
+    [QUALITY] Syntax Error at line 1: expected ':'
+[QUALITY] Low comment density.
+    
