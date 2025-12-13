@@ -8,7 +8,7 @@ app = FastAPI(title="CodeAudit — Local Version")
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
-        "",  # Vercel frontend
+        "https://codereview-audit-msixzaokh-ishani-modys-projects.vercel.app",  # Vercel frontend
         "http://localhost:3000",                # local React dev
         "http://localhost:5173",                # if you ever use Vite
     ],
