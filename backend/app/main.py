@@ -7,10 +7,14 @@ app = FastAPI(title="CodeAudit — Local Version")
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"], 
+    allow_origins=[
+        "",  # Vercel frontend
+        "http://localhost:3000",                # local React dev
+        "http://localhost:5173",                # if you ever use Vite
+    ],
     allow_credentials=True,
-    allow_methods=["*"], 
-    allow_headers=["*"]
+    allow_methods=["GET", "POST", "PUT", "DELETE", "OPTIONS"],
+    allow_headers=["*"],
 )
 
 app.include_router(submissions.router)
