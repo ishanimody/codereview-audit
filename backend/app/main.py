@@ -3,6 +3,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from .database import Base, engine
 from .routers import submissions, submission_details
 
+
 app = FastAPI(title="CodeAudit — Local Version")
 
 app.add_middleware(
