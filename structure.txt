@@ -5,6 +5,7 @@ C:.
 ¦   
 +---backend
 ¦   ¦   .env
+¦   ¦   .gitignore
 ¦   ¦   codeaudit.db
 ¦   ¦   requirements.txt
 ¦   ¦   
